@@ -2,6 +2,8 @@
 > Linux driver for the LCD on the GIGABYTE AORUS WATERFORCE X coolers.
 > Not affiliated with GIGABYTE.
 
+https://github.com/user-attachments/assets/97a6896a-53f6-4e72-84e2-2d50ce41db89
+
 ## What is this?
 This is a simple driver that allows you to control your Aorus Waterforce X cooler's LCD from Linux.
 It is written in Rust and consists of three crates:
