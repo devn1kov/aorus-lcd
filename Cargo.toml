@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["aorus-lcd","aorus-lcd-daemon", "aorus-protocol"]
+
+[workspace.dependencies]
+zbus = { version = "6.5.0", default-features = false }

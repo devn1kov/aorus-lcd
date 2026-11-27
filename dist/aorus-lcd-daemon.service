@@ -1,0 +1,11 @@
+[Unit]
+Description=AORUS WATERFORCE X LCD daemon
+
+[Service]
+Type=dbus
+BusName=io.github.devn1kov.AorusLcd
+ExecStart=/usr/local/bin/aorus-lcd-daemon
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,2 @@
+# Give the logged-in user access to the AORUS WATERFORCE X (1044:7a4d) without root
+KERNEL=="hidraw*", ATTRS{idVendor}=="1044", ATTRS{idProduct}=="7a4d", MODE="0660", TAG+="uaccess"

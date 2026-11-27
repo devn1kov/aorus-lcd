@@ -1,0 +1,10 @@
+[package]
+name = "aorus-lcd-daemon"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+aorus_protocol = { path = "../aorus-protocol" }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "time", "sync", "signal"]}
+zbus = { workspace = true, features = ["tokio", "service"] }
